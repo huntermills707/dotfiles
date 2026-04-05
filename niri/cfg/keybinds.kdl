@@ -12,7 +12,8 @@ binds {
     Mod+T                               hotkey-overlay-title="Open Terminal: Ghostty" { spawn "ghostty"; }
     Mod+D                               hotkey-overlay-title="Open App Launcher: noctalia launcher" { spawn-sh "qs -c noctalia-shell ipc call launcher toggle"; }
     Mod+B                               hotkey-overlay-title="Open Browser: firefox" { spawn "firefox"; }
-    Mod+P                               hotkey-overlay-title="Open Proton:" { spawn "firefox" "--new-window" "https://account.proton.me/apps"; }
+    Mod+P                               hotkey-overlay-title="Open Proton" { spawn "firefox" "--new-window" "https://account.proton.me/apps"; }
+    Mod+V                               hotkey-overlay-title="Open NordVPN: nordvpn" { spawn "nordvpn"; }
     Mod+ALT+L                           hotkey-overlay-title="Lock Screen: noctalia lock" { spawn-sh "qs -c noctalia-shell ipc call lockScreen lock"; }
     Mod+Shift+Q                         hotkey-overlay-title="Session Menu: noctalia sessionMenu" { spawn-sh "qs -c noctalia-shell ipc call sessionMenu toggle"; }
 
